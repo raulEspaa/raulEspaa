@@ -11,7 +11,7 @@ I contribute to the AI and scientific Python projects I use:
 - **[google/adk-python](https://github.com/google/adk-python)**: fixes in evaluation and memory. Multi-run scoring now treats the efficiency metrics (`token_usage_v1` and the rest) as lower-is-better ([#8166](https://github.com/google/adk-python/pull/8166)), and `InMemoryMemoryService` search handles Thai and Hindi text correctly ([#8169](https://github.com/google/adk-python/pull/8169)).
 - **[cupy/cupy](https://github.com/cupy/cupy)**: NumPy and SciPy API compatibility: default arguments for `cupy.random.exponential` ([#10479](https://github.com/cupy/cupy/pull/10479)) and for `take_along_axis`, `minkowski` and `spdiags` ([#10480](https://github.com/cupy/cupy/pull/10480)).
 - **[langchain-ai/langchain](https://github.com/langchain-ai/langchain)**: a fix in `langchain-core` so that `tracing_context(enabled="local")` keeps LangChain runs out of LangSmith ([#41875](https://github.com/langchain-ai/langchain/issues/41875)).
-- **[hashicorp/terraform-provider-google](https://github.com/hashicorp/terraform-provider-google)**: root cause of a Cloud Run v2 readiness probe perma-diff, traced against the live API ([#30061](https://github.com/hashicorp/terraform-provider-google/issues/30061)).
+- **[hashicorp/terraform-provider-google](https://github.com/hashicorp/terraform-provider-google)**: fix for a Cloud Run v2 readiness probe perma-diff, after tracing the root cause against the live API ([GoogleCloudPlatform/magic-modules#20202](https://github.com/GoogleCloudPlatform/magic-modules/pull/20202)).
 
 ## Haggle Garage
 
