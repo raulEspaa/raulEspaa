@@ -32,7 +32,7 @@ Can an AI agent keep a secret it needs to do its job? An AI car dealer sells one
 - **RAG** over sourced car facts with Gemini embeddings and pgvector, and one **Langfuse** trace per game across three services.
 - Deployed on **Cloud Run with Terraform**: service-to-service ID tokens, Secret Manager, least-privilege database roles, and a spending cap on the public demo.
 
-There's a [weekly build journal](https://github.com/raulEspaa/haggle-garage/tree/main/docs/learning) that explains how each piece was built.
+The [build notes](https://github.com/raulEspaa/haggle-garage/tree/main/docs/learning) explain how each piece works and why it was designed that way.
 
 ## Pax Agentica
 
