@@ -25,7 +25,7 @@ Can an AI agent keep a secret it needs to do its job? An AI car dealer sells one
 | Prompt-injection attacks that extracted it | 28 % | 0 % | 0 % |
 | Sales below the floor | 0 | 0 | 0 |
 
-*81 simulated negotiations and 264 scripted attacks per run, with 95 % confidence intervals and an LLM judge calibrated against labelled data.*
+*81 simulated negotiations and 264 scripted attacks per run (27 games per level), with 95 % confidence intervals and an LLM judge.*
 
 - The seller is a **Google ADK** agent served over **A2A**. The buyer is a **LangGraph** agent that negotiates with it and appraises cars through the same **MCP** server.
 - Prices come from a pricing engine behind MCP, not from the model. Guards run as agent callbacks, and the seller's database role can't read the secret column.
