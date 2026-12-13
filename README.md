@@ -2,16 +2,16 @@
 
 **Software engineer, backend and AI.** Gijón, Spain. EU citizen, open to relocation.
 
-By day I work on a warehouse management platform that runs live logistics sites, mostly on transactional workflows and the data access layer (C#, .NET, SQL Server). Before that I spent an internship building tooling to evaluate language models and red-teaming them for information leakage, unsafe output and tool misuse, and I've done computer-vision model testing for IKEA and William Hill. Now I also build the agents.
+By day I work on a warehouse management platform that runs live logistics sites, mostly on transactional workflows and the data access layer (C#, .NET, SQL Server). Before that I spent an internship building tooling to evaluate language models and red-teaming them for information leakage, unsafe output and tool misuse. Now I also build the agents.
 
 ## Open source
 
-I contribute to the AI and scientific Python projects I use:
+I send fixes to the AI and Python projects I use, usually after reproducing the bug and confirming the cause against the real system:
 
-- **[google/adk-python](https://github.com/google/adk-python)**: fixes in evaluation and memory. Multi-run scoring now treats the efficiency metrics (`token_usage_v1` and the rest) as lower-is-better ([#8166](https://github.com/google/adk-python/pull/8166)), and `InMemoryMemoryService` search handles Thai and Hindi text correctly ([#8169](https://github.com/google/adk-python/pull/8169)).
-- **[cupy/cupy](https://github.com/cupy/cupy)**: NumPy and SciPy API compatibility: default arguments for `cupy.random.exponential` ([#10479](https://github.com/cupy/cupy/pull/10479)) and for `take_along_axis`, `minkowski` and `spdiags` ([#10480](https://github.com/cupy/cupy/pull/10480)).
-- **[langchain-ai/langchain](https://github.com/langchain-ai/langchain)**: a fix in `langchain-core` so that `tracing_context(enabled="local")` keeps LangChain runs out of LangSmith ([#41875](https://github.com/langchain-ai/langchain/issues/41875)).
+- **[google/adk-python](https://github.com/google/adk-python)** (merged): multi-run evaluation now treats the efficiency metrics (`token_usage_v1` and the rest) as lower-is-better ([5d9f3df](https://github.com/google/adk-python/commit/5d9f3dfc208b4f24147b8696ddc35cca9c131287)), and `InMemoryMemoryService` search handles Thai and Hindi text correctly ([50d22fc](https://github.com/google/adk-python/commit/50d22fcc54f1c5c453ac0f3b8fbc06715562eb53)).
+- **[confident-ai/deepeval](https://github.com/confident-ai/deepeval)** (merged): the synthesizer gives each document a valid, unique Chroma collection name ([#3799](https://github.com/confident-ai/deepeval/pull/3799)).
 - **[hashicorp/terraform-provider-google](https://github.com/hashicorp/terraform-provider-google)**: fix for a Cloud Run v2 readiness probe perma-diff, after tracing the root cause against the live API ([GoogleCloudPlatform/magic-modules#20202](https://github.com/GoogleCloudPlatform/magic-modules/pull/20202)).
+- **[cupy/cupy](https://github.com/cupy/cupy)**: NumPy and SciPy API compatibility: default arguments for `cupy.random.exponential` ([#10479](https://github.com/cupy/cupy/pull/10479)) and for `take_along_axis`, `minkowski` and `spdiags` ([#10480](https://github.com/cupy/cupy/pull/10480)).
 
 ## Haggle Garage
 
